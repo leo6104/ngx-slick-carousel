@@ -70,5 +70,10 @@
     "@types/slick-carousel": "^1.6.40",
     "slick-carousel": "^1.8.1",
     "tslib": "^2.7.0"
+  },
+  "overrides": {
+    "tar": "8.0.5",
+    "vite": "7.3.8",
+    "ws": "8.23.1"
   }
 }
